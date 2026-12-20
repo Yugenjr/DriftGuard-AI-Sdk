@@ -1292,6 +1292,8 @@ def startup_event():
 # ----------------------------------------------------
 from routers import auth, projects, models, telemetry, retraining, audit, evidently
 
+import utils.transport
+import utils.session
 app.include_router(auth.router)
 app.include_router(projects.router)
 app.include_router(models.router)
